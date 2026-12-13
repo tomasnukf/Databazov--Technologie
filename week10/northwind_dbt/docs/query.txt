@@ -1,0 +1,14 @@
+Revenue by month
+SELECT order_month, revenue
+FROM dbt_reporting.rpt_revenue_by_month
+ORDER BY order_month;
+
+Top 10
+SELECT product_name, revenue
+FROM dbt_reporting.rpt_top_products
+ORDER BY revenue DESC;
+
+Revenue by category
+SELECT category_name, revenue
+FROM dbt_reporting.rpt_revenue_by_category
+ORDER BY revenue DESC;
